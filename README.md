@@ -56,4 +56,3 @@ https://drive.google.com/drive/folders/1O4wMa9Bf7jI_A-G0WSpOZne672ZuVHwc?usp=sha
 ---
 
 Author: Sangeetha R
-Domain: Electronics and PCB Design
